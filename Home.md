@@ -1,64 +1,45 @@
-# 🏨 Sistema de Reservas para un Hotel
+# 🏨 Sistema de Reservas para Hotel  
+Documentación Oficial del Proyecto
 
-## 1. Descripción General
-
-Este proyecto consiste en el diseño de un sistema de reservas para un hotel.  
-El sistema permitirá a los clientes:
-
-- Consultar la disponibilidad de habitaciones  
-- Realizar reservas en línea  
-- Gestionar pagos digitales  
-- Registrar el check-in  
-- Registrar el check-out  
-
-El objetivo principal del sistema es **automatizar y optimizar la gestión de reservas**, facilitando el trabajo del personal del hotel y mejorando la experiencia del cliente.
+Bienvenido a la documentación del Sistema de Reservas para un Hotel.  
+Aquí se detalla todo el diseño arquitectónico, modelos, diagramas UML y procesos internos del sistema.
 
 ---
 
-## 2. Alcance del Sistema
+## 📌 Índice de Documentación
 
-### 2.1 Funcionalidades Incluidas
+### 🧭 1. Introducción  
+- Descripción del Proyecto  
+- Objetivos  
+- Alcance  
+- Tecnologías Propuestas  
 
-El sistema incluirá:
+### 🧱 2. Arquitectura del Sistema  
+- Vista de Contexto  
+- Vista Funcional  
+- Vista Lógica  
+- Vista de Desarrollo  
+- Vista de Despliegue  
 
-- Gestión de clientes  
-- Gestión de habitaciones  
-- Gestión de reservas  
-- Procesamiento de pagos en línea  
-- Registro de check-in y check-out  
-- Historial de reservas  
+### 🧩 3. Modelado UML  
+- Diagrama de Componentes  
+- Diagrama de Clases  
+- Modelo ER (Base de Datos)
 
-### 2.2 Funcionalidades NO Incluidas
+### 🔄 4. Diagramas de Secuencia  
+- Realizar Reserva  
+- Pagar Reserva  
+- Check-In  
+- Check-Out  
+- Login  
+- Cancelar Reserva  
+- Ver Disponibilidad  
 
-No forman parte del alcance inicial:
-
-- Módulo contable  
-- Gestión de inventarios  
-- Operación en múltiples hoteles  
-
----
-
-## 3. Actores del Sistema
-
-| Actor              | Rol en el sistema                                      |
-|--------------------|--------------------------------------------------------|
-| **Cliente**        | Consulta disponibilidad, realiza reservas y pagos      |
-| **Recepcionista**  | Gestiona check-in y check-out                           |
-| **Administrador**  | Configura habitaciones, tarifas y supervisa el sistema |
-| **Pasarela de Pago** | Procesa transacciones de pago externas               |
-
----
-
-## 4. Organización de la Wiki
-
-La documentación del sistema se estructura en las siguientes secciones:
-
-1. **Requerimientos del Sistema**  
-2. **Casos de Uso**  
-3. **Modelo de Datos**  
-4. **Diagramas de Diseño**  
-5. **Plan de Pruebas**  
-
-Cada sección se desarrollará progresivamente durante el proyecto.
+### 📦 5. Conclusiones  
+- Resumen de la Arquitectura  
+- Justificación del Diseño  
+- Proximas Mejoras  
 
 ---
+
+> Este Wiki contiene toda la documentación necesaria para comprender el sistema desde su arquitectura de alto nivel hasta los detalles de dominio y procesos dinámicos.
