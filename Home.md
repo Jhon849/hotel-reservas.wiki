@@ -1,55 +1,64 @@
-🏨 Sistema de Reservas para un Hotel
+# 🏨 Sistema de Reservas para un Hotel
 
-📘 1. Descripción General
-El proyecto busca diseñar un sistema de reservas que permita:
+## 1. Descripción General
 
+Este proyecto consiste en el diseño de un sistema de reservas para un hotel.  
+El sistema permitirá a los clientes:
 
-🔍 Consultar disponibilidad de habitaciones
+- Consultar la disponibilidad de habitaciones  
+- Realizar reservas en línea  
+- Gestionar pagos digitales  
+- Registrar el check-in  
+- Registrar el check-out  
 
-🛏️ Realizar reservas en línea
+El objetivo principal del sistema es **automatizar y optimizar la gestión de reservas**, facilitando el trabajo del personal del hotel y mejorando la experiencia del cliente.
 
-💳 Gestionar pagos en línea
+---
 
-🟢 Registrar check-in
+## 2. Alcance del Sistema
 
-🔴 Registrar check-out
+### 2.1 Funcionalidades Incluidas
 
-El objetivo principal es automatizar la gestión del hotel.
+El sistema incluirá:
 
+- Gestión de clientes  
+- Gestión de habitaciones  
+- Gestión de reservas  
+- Procesamiento de pagos en línea  
+- Registro de check-in y check-out  
+- Historial de reservas  
 
+### 2.2 Funcionalidades NO Incluidas
 
-🎯 2. Alcance del Sistema
-✔ Funcionalidades incluidas
+No forman parte del alcance inicial:
 
-> Gestión de clientes
+- Módulo contable  
+- Gestión de inventarios  
+- Operación en múltiples hoteles  
 
-> Gestión de habitaciones
+---
 
-> Gestión de reservas
+## 3. Actores del Sistema
 
-> Procesamiento de pagos
+| Actor              | Rol en el sistema                                      |
+|--------------------|--------------------------------------------------------|
+| **Cliente**        | Consulta disponibilidad, realiza reservas y pagos      |
+| **Recepcionista**  | Gestiona check-in y check-out                           |
+| **Administrador**  | Configura habitaciones, tarifas y supervisa el sistema |
+| **Pasarela de Pago** | Procesa transacciones de pago externas               |
 
-> Registro de check-in/check-out
+---
 
-> Historial de reservas
+## 4. Organización de la Wiki
 
+La documentación del sistema se estructura en las siguientes secciones:
 
+1. **Requerimientos del Sistema**  
+2. **Casos de Uso**  
+3. **Modelo de Datos**  
+4. **Diagramas de Diseño**  
+5. **Plan de Pruebas**  
 
-❌ Funcionalidades NO incluidas
+Cada sección se desarrollará progresivamente durante el proyecto.
 
-> Módulo contable
-
-> Gestión de inventarios
-
-> Múltiples hoteles
-
-
-
-👥 3. Actores del Sistema
-
-| Actor               | Descripción                                           |
-|---------------------|-------------------------------------------------------|
-| 🧑‍💼 **Cliente**        | Consulta disponibilidad, realiza reservas y paga     |
-| 🛎️ **Recepcionista**    | Registra entrada y salida de huéspedes              |
-| 🧑‍🔧 **Administrador**   | Gestiona habitaciones, precios y reportes          |
-| 💳 **Pasarela de Pago** | Sistema externo responsable de procesar los pagos   |
+---
