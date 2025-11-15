@@ -19,4 +19,4 @@ Este modelo permite visualizar qué usuarios intervienen en el sistema y qué ac
 - **Administrador:** administra habitaciones y tarifas.  
 - **Pasarela de Pago:** procesa los pagos en línea.
 
-El diagrama ayuda a comprender el alcance funcional del sistema y las responsabilidades de cada actor.
+
